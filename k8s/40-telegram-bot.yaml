@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telegram-bot-service
+  namespace: tanyata
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: telegram-bot-service
+  template:
+    metadata:
+      labels:
+        app: telegram-bot-service
+    spec:
+      containers:
+        - name: telegram-bot-service
+          image: tanyata-bot:v1.0
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: tanyata-config
+            - secretRef:
+                name: tanyata-secret
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "96Mi"
+            limits:
+              cpu: "250m"
+              memory: "192Mi"
