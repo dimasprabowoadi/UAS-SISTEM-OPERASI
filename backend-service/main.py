@@ -27,9 +27,10 @@ class Ask(BaseModel):
 
 def make_prompt(q, ctx):
     blok = '\n\n'.join('[Halaman ' + str(c['page']) + '] ' + c['text'] for c in ctx)
-    return ('Kamu asisten Pedoman Tugas Akhir UNESA. Jawab singkat dalam bahasa Indonesia '
-            'HANYA berdasarkan KONTEKS. Jika tidak ada di konteks, jawab: Tidak ditemukan di pedoman. '
-            'Sebutkan nomor halaman.\n\nKONTEKS:\n' + blok + '\n\nPERTANYAAN: ' + q + '\nJAWABAN:')
+    return ('Jawab pertanyaan berdasarkan KONTEKS berikut, dalam bahasa Indonesia, '
+            'maksimal 2 kalimat. Jika konteks tidak memuat jawabannya, tulis persis: '
+            'Tidak ditemukan di pedoman.\n\nKONTEKS:\n' + blok +
+            '\n\nPERTANYAAN: ' + q + '\nJAWABAN:')
 
 @app.get('/health')
 def health():
