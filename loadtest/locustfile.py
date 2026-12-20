@@ -15,8 +15,6 @@ class RagUser(HttpUser):
 
     @task
     def ask_rag(self):
-        payload = {
-            "query": random.choice(QUESTIONS),
-            "bypass_cache": BYPASS_CACHE,
-        }
-        self.client.post("/ask", json=payload, name="/ask")
+        url = "/ask?nocache=true" if BYPASS_CACHE else "/ask"
+        payload = {"question": random.choice(QUESTIONS)}
+        self.client.post(url, json=payload, name="/ask", timeout=180)
