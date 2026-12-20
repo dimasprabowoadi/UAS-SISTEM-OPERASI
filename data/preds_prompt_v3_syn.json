@@ -1,0 +1,152 @@
+[
+ {
+  "q": "Bagaimana cara lulus tanpa skripsi?",
+  "ref": "Karya mahasiswa yang meraih juara lomba tingkat nasional atau internasional, atau artikel di jurnal nasional terakreditasi minimal SINTA 4 atau jurnal internasional bereputasi, dapat disetarakan dengan Tugas Akhir.",
+  "pred": "Untuk lulus tanpa skripsi, Anda perlu memperoleh juara dalam lomba atau kompetisi tingkat nasional atau internasional. Anda juga perlu menyelesaikan tugas akhir yang disetarakan dengan skripsi. Jika konteks tidak sama, jawabannya adalah: Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa persen porsi bimbingan dosen untuk tugas akhir S1 dibanding S2 dan S3?",
+  "ref": "Alokasi pembimbingan Tugas Akhir ditetapkan sebesar 75% terbimbing untuk Program D-4/S-1, 50% terbimbing untuk Program S-2, dan 25% terbimbing untuk Program S-3.",
+  "pred": "Porsi bimbingan dosen untuk tugas akhir S1 dibandingkan dengan S2 dan S3 adalah 50%."
+ },
+ {
+  "q": "Artikel jurnal SINTA berapa yang bikin mahasiswa S1 bisa bebas ujian skripsi?",
+  "ref": "Mahasiswa D-4 dan S-1 yang menerbitkan artikel di jurnal SINTA 2, SINTA 1, atau jurnal internasional bereputasi (Scopus) memperoleh nilai A dan dibebaskan dari ujian tugas akhir. Jika terbit di SINTA 3 atau SINTA 4, mahasiswa mendapat nilai minimal A- tetapi tetap wajib mengikuti ujian tugas akhir.",
+  "pred": "Dengan artikel yang terbit pada jurnal SINTA 4 atau SINTA 3, mahasiswa S1 dengan nilai A- (A minus) dapat mengikuti ujian tugas akhir dan diberikan nilai A untuk mata kuliah Seminar Proposal Tugas Akhir (2 sks) dan Tugas Akhir (4 sks). Dengan artikel yang terbit pada jurnal SINTA 2, SINTA 1, atau jurnal internasional bereputasi (terindeks Scopus), mahasiswa S1 dengan nilai A dapat mengikuti ujian tugas akhir dan diberikan nilai A untuk mata kuliah Seminar Proposal Tugas Akhir (2 sks) dan Tugas Akhir (4 sks)."
+ },
+ {
+  "q": "Minimal harus punya berapa SKS dan IPK berapa supaya anak S1 boleh ambil skripsi?",
+  "ref": "Mahasiswa Program Sarjana Terapan dan Sarjana dapat memprogram tugas akhir setelah mengumpulkan minimal 100 sks dengan IPK minimal 2,50. Mahasiswa juga wajib telah lulus mata kuliah Metodologi Penelitian atau yang setara dengan nilai minimal C.",
+  "pred": "Dari konteks, minimal harus punya 2 SKS dan 4 IPK untuk bisa ambil skripsi. Jika SKS dan IPK tersebut tidak mencapai, maka anak S1 tidak bisa ambil skripsi."
+ },
+ {
+  "q": "Mahasiswa S1 dapat berapa dosen pembimbing untuk tugas akhir?",
+  "ref": "Mahasiswa Program Sarjana Terapan dan Sarjana dibimbing oleh 1 orang dosen pembimbing tugas akhir. Sementara itu, mahasiswa Program Magister, Magister Terapan, Doktor, dan Doktor Terapan memiliki 2 orang dosen pembimbing.",
+  "pred": "Mahasiswa S1 dapat berapa dosen pembimbing untuk tugas akhirnya adalah satu."
+ },
+ {
+  "q": "Sebelum daftar sempro S1 wajib ikut nonton seminar proposal teman minimal berapa kali?",
+  "ref": "Mahasiswa wajib mengikuti minimal 5 kali seminar proposal mahasiswa lain yang dibuktikan dengan Kartu Partisipasi Seminar Proposal Tugas Akhir. Selain itu, mahasiswa harus sudah lulus minimal 30% mata kuliah termasuk Metodologi Penelitian dengan nilai minimal C.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa nilai minimal lulus sempro S1 dan dikasih waktu berapa lama buat revisi?",
+  "ref": "Mahasiswa dinyatakan lulus seminar proposal apabila memperoleh Nilai Akhir (NA) minimal 70 dengan bobot 2 sks. Proposal yang layak dengan revisi wajib diselesaikan maksimal 1 bulan setelah seminar proposal, atau mahasiswa harus melaksanakan seminar proposal ulang.",
+  "pred": "Dalam ujian proposal tugas akhir, mahasiswa yang lulus dengan status tanpa revisi diberi kesempatan merevisi naskah proposal paling lama 3 bulan. Dalam jangka waktu tersebut, mahasiswa tidak dapat menyelesaikan revisi proposal, sehingga kelulusannya dinyatakan batal dan diwajibkan mengikuti ujian ulang."
+ },
+ {
+  "q": "Selama menyusun laporan skripsi wajib bimbingan ke dosen minimal berapa kali?",
+  "ref": "Mahasiswa wajib melakukan bimbingan tatap muka dengan dosen pembimbing minimal 8 kali dalam satu semester yang tercatat di Logbook Bimbingan SIPINTAR. Jumlah bimbingan tersebut dapat diakumulasikan pada semester berikutnya selama mahasiswa memprogram tugas akhir.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa batas maksimal plagiasi dan tenggat revisi ujian proposal untuk mahasiswa S2?",
+  "ref": "Tingkat kemiripan plagiasi proposal tugas akhir Program Magister maksimal 25% dengan syarat kelulusan ujian proposal minimal NA 70 berbobot 3 sks. Jika lulus dengan revisi, mahasiswa diberi waktu paling lama 3 bulan atau kelulusannya dinyatakan batal.",
+  "pred": "Terdapat batas maksimal 20% (20% dari 100%) dalam perbandingan antara nilai NA (Nasihat) dan nilai NA (Nasihat) yang dinyatakan sebagai nilai \"layak\" atau \"dibatasi\". Jika mahasiswa menyelesaikan revisi proposal sebelum seminar proposal dilaksanakan, maka mahasiswa dapat menyelesaikan proposal tersebut sebelum ujian proposal. Jika mahasiswa tidak menyelesaikan revisi proposal sebelum seminar proposal dilaksanakan, maka ujian proposal akan dianggap \"dibatasi\" dan mahasiswa harus melaksanakan seminar proposal ulang."
+ },
+ {
+  "q": "Supaya mahasiswa S2 dapat nilai A di mata kuliah Publikasi harus terbit di mana?",
+  "ref": "Untuk meraih nilai A pada Mata Kuliah Publikasi berbobot 4 sks, artikel mahasiswa Magister harus sudah terbit (published) di jurnal nasional SINTA 1-2, jurnal internasional terindeks Scopus, atau prosiding seminar internasional terindeks Scopus.",
+  "pred": "Tugas akhir yang telah dikumpulkan, mahasiswa dapat melakukan publikasi ilmiah. Publikasi mahasiswa dihargai sebagai Mata Kuliah Publikasi dengan beban belajar sebesar 8 sks yang harus diprogram mahasiswa. Penilaian Mata Kuliah Publikasi dilakukan oleh Promotor dan Kopromotor berdasarkan publikasi yang dimiliki mahasiswa dengan ketentuan seperti yang tersaji pada Tabel."
+ },
+ {
+  "q": "Apakah mahasiswa boleh ganti dosen pembimbing kalau skripsi mentok dan apa syaratnya?",
+  "ref": "Mahasiswa dapat mengajukan pergantian pembimbing setelah mengikuti bimbingan minimal 2 semester sejak SK pembimbing terbit tanpa perkembangan signifikan, atau atas alasan kuat dari Koorprodi. Pengajuan disampaikan kepada Dekan dengan persetujuan Koorprodi dan hanya berlaku 1 kali.",
+  "pred": "Dengan skripsi mentok, mahasiswa boleh ganti dosen pembimbing kalau skripsi mentok. Syaratnya adalah skripsi mentok, anggota Penguji II, dan dosen pembimbing."
+ },
+ {
+  "q": "Abstrak laporan tugas akhir maksimal berapa kata dan kata kuncinya paling banyak berapa?",
+  "ref": "Abstrak ditulis dalam 1 halaman dengan spasi tunggal dan maksimal 250 kata. Pada bagian akhir abstrak wajib dicantumkan kata kunci paling banyak 6 kata kunci.",
+  "pred": "Kata kunci: laporan tugas akhir, maksimal, kata, kata kuncinya, paling banyak, 250, 6, 79, 14, 90, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 13, 14, 1"
+ },
+ {
+  "q": "Ukuran kertas dan jenis huruf standar untuk mencetak naskah skripsi UNESA apa?",
+  "ref": "Naskah laporan tugas akhir diketik bolak-balik pada kertas HVS ukuran A5 (14,8 x 21 cm) 80 gram. Tipe huruf yang digunakan untuk seluruh naskah adalah Book Antiqua ukuran 10 pt.",
+  "pred": "Kertas HVS ukuran A5 (14,8 X 21 cm) dengan 80 gram, bolak-balik, dan batas ketikan 2,5 cm, 2,5 cm, 2 cm, dan 2 cm."
+ },
+ {
+  "q": "Berapa ukuran margin dan jarak spasi pengetikan laporan tugas akhir?",
+  "ref": "Batas ketikan (margin) adalah tepi kiri 2,5 cm, atas 2,5 cm, kanan 2 cm, dan bawah 2 cm. Isi teks diketik dengan spasi multiple 1,15, kecuali kutipan langsung lebih dari 4 baris yang ditulis dengan 1 spasi.",
+  "pred": "Dalam naskah tersebut, kertas khusus seperti kertas milimeter untuk grafik dan kertas kalkir untuk bagan atau peta diperlukan. Dalam hal ini, kertas yang diperlukan adalah kertas A5 (14,8 x 21 cm) dengan ukuran 80 gram. Kertas A5 memiliki ukuran 14,8 x 21 cm, yang sesuai dengan ukuran naskah yang diberikan."
+ },
+ {
+  "q": "Berapa persen batas plagiasi dan kapan harus kumpul naskah sebelum sidang skripsi S1?",
+  "ref": "Mahasiswa D-4 dan S-1 wajib melampirkan Surat Keterangan Bebas Plagiasi maksimal 25% yang ditandatangani pembimbing dan disahkan Koorprodi. Naskah laporan tugas akhir diserahkan rangkap 3 kepada Koorprodi paling lambat 1 minggu sebelum pelaksanaan ujian.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Untuk mahasiswa S3 berapa batas plagiasi dan jumlah rangkap draf ujian tertutup?",
+  "ref": "Mahasiswa Program Doktor dan Doktor Terapan wajib memenuhi tingkat kemiripan plagiasi maksimal 20% yang ditandatangani promotor dan disahkan Koorprodi. Draf tugas akhir yang telah disetujui harus diserahkan sebanyak 6 rangkap.",
+  "pred": "Jawabannya adalah: Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Saat sidang skripsi S1 ada berapa orang dosen yang menguji?",
+  "ref": "Tim penguji tugas akhir Program Sarjana Terapan dan Sarjana berjumlah 3 orang, yaitu Ketua Penguji dan Anggota Penguji I yang bukan pembimbing serta Anggota Penguji II yang merupakan dosen pembimbing.",
+  "pred": "Dosen pembimbing tugas akhir untuk mahasiswa Program Sarjana Terapan dan Sarjana berjumlah satu, sedangkan untuk mahasiswa Program Magister, Magister Terapan, Doktor, dan Doktor Terapan berjumlah dua orang. Dosen yang berwenang membimbing tugas akhir adalah dosen yang memiliki persyaratan sebagai berikut. A. Memiliki jabatan akademik dan kualifikasi pendidikan sebagai berikut. 1) Dosen pembimbing untuk program Sarjana Terapan (D4) dan Sarjana (S1): a) Artikel minimal diterbitkan pada jurnal nasional terakreditasi SINTA 4. b) Artikel dipublikasikan paling cepat pada saat Semester 4. c) Mahasiswa diperkenankan memasukkan nama dosen lain yang terlibat sebagai penulis keempat dan seterusnya. B. Ketent"
+ },
+ {
+  "q": "Sidang skripsi S1 durasinya berapa lama dan presentasi mahasiswa dikasih berapa menit?",
+  "ref": "Ujian tugas akhir Program Sarjana Terapan dan Sarjana berlangsung maksimal 90 menit. Mahasiswa diberi waktu 15 menit untuk memaparkan hasil penelitian dan masing-masing 20 menit sesi pengujian oleh ketiga penguji.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa batas nilai minimal lulus sidang skripsi S1 dan berapa bobot SKS-nya?",
+  "ref": "Mahasiswa Program Sarjana Terapan dan Sarjana dinyatakan lulus ujian tugas akhir jika memperoleh nilai minimal 56 atau C dengan bobot 4 sks. Mahasiswa yang mendapat nilai kurang dari 56 diberi kesempatan mengikuti ujian ulang pada periode yang sama.",
+  "pred": "Berdasarkan konteks, nilai minimum lulus sidang skripsi S1 adalah 70 dan bobot SKSnya adalah 8 sks."
+ },
+ {
+  "q": "Kalau lulus sidang skripsi dengan revisi dikasih batas waktu berapa lama?",
+  "ref": "Mahasiswa D-4 dan S-1 yang lulus ujian tugas akhir dengan revisi wajib menyelesaikannya maksimal 3 bulan sejak tanggal ujian. Jika melewati tenggat tersebut, kelulusannya digugurkan dan wajib menyusun proposal tugas akhir baru.",
+  "pred": "Koordinator Pendidikan dapat mengadakan pertemuan antara mahasiswa, promotor, kopromotor, dan penguji kelayakan untuk mendiskusikan bagian yang belum layak. Mahasiswa diberikan waktu maksimal tiga bulan untuk melakukan revisi. Apabila sampai batas waktu tersebut mahasiswa tidak dapat menyelesaikan revisinya, ujian kelayakan dinyatakan gugur dan mahasiswa harus mengajukan ujian kelayakan ulang."
+ },
+ {
+  "q": "Mahasiswa S2 boleh ujian tesis ulang berapa kali dan apa konsekuensinya kalau gagal lagi?",
+  "ref": "Mahasiswa Magister hanya diberi kesempatan ujian tugas akhir ulang maksimal 1 kali paling lambat 3 bulan setelah tidak lulus atau gagal revisi. Jika tetap tidak lulus pada ujian ulang, Koorprodi mengusulkan penerbitan SK pemberhentian (drop out) dan biaya ujian ulang ditanggung mahasiswa.",
+  "pred": "Mahasiswa S2 boleh ujian tesis ulang berapa kali dan apa konsekuensinya kalau gagal lagi? Dalam konteks ini, ujian tesis ulang boleh dilakukan sebanyak 1 kali. Jika mahasiswa gagal ulang, mereka dinyatakan batal dan harus mengikuti ujian ulang tesis."
+ },
+ {
+  "q": "Kalau ikut lomba PKM harus lolos sampai tahap mana biar bisa disetarakan dengan tugas akhir?",
+  "ref": "Karya mahasiswa pada ajang PKM 8 Bidang maupun PKM Gagasan Futuristik Tertulis (PKM-GFT) dapat disetarakan dengan Tugas Akhir apabila berhasil lolos ke Pekan Ilmiah Mahasiswa Nasional (PIMNAS).",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Apa syarat publikasi bagi mahasiswa S1 atau D4 supaya bisa ikut yudisium?",
+  "ref": "Mahasiswa D-4 dan S-1 wajib mengunggah Laporan Tugas Akhir ke Repositori UNESA serta mempublikasikan artikel di jurnal ilmiah sebagai penulis pertama. Khusus D-4 dengan bentuk prototipe, proyek, atau bentuk lain, publikasi juga dapat berupa Hak Kekayaan Intelektual (HKI) atau Paten.",
+  "pred": "Untuk mahasiswa S1 atau D4 yang ingin ikut yudisium, syarat publikasi yang diperlukan adalah:\n\n1. Artikel yang terbit pada jurnal SINTA 2, SINTA 1, atau jurnal internasional bereputasi (terindeks Scopus) harus diterbitkan oleh jurnal yang memenuhi standar akreditasi dan etika publikasi ilmiah.\n\n2. Mahasiswa harus memprogram mata kuliah terkait tugas akhir di SIPINTAR (D4/S1: Seminar Proposal Tugas Akhir dan Tugas Akhir; S2: Proposal Tugas Akhir, Pengembangan Instrumen Penelitian/Prapenelitian/Desain Prototipe, Seminar Hasil Penelitian, Publikasi, dan Tugas Akhir).\n\n3. Jurnal yang dipublikasikan paling cepat pada saat Semester 4"
+ },
+ {
+  "q": "Bolehkah pakai bantuan AI seperti ChatGPT untuk mengerjakan tugas akhir di UNESA?",
+  "ref": "Penggunaan AI diperbolehkan secara terbatas untuk mendukung penyusunan tugas akhir, seperti pengolahan data, pengecekan tata bahasa, atau perumusan ide. Mahasiswa wajib mengakuinya secara eksplisit dalam Form Pernyataan Penggunaan AI (Lampiran 21) tanpa menggantikan orisinalitas karya.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Apa sanksi bagi mahasiswa yang ketahuan melakukan plagiasi pada tugas akhirnya?",
+  "ref": "Plagiasi merupakan pelanggaran akademik yang dapat dikenai sanksi berupa pembatalan tugas akhir, skorsing akademik, atau pemberhentian sebagai mahasiswa UNESA.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa biaya UKT per semester kalau mahasiswa hanya memprogram mata kuliah skripsi?",
+  "ref": "Tidak ditemukan di pedoman.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Kapan jadwal pendaftaran dan pelaksanaan wisuda UNESA tahun 2025?",
+  "ref": "Tidak ditemukan di pedoman.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa skor minimal tes bahasa Inggris TEP atau TOEFL sebagai syarat daftar sidang skripsi?",
+  "ref": "Tidak ditemukan di pedoman.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Apa aturan pakaian atau dresscode wajib bagi mahasiswa saat mengikuti sidang skripsi?",
+  "ref": "Tidak ditemukan di pedoman.",
+  "pred": "Tidak ditemukan di pedoman."
+ },
+ {
+  "q": "Berapa batas maksimal masa studi mahasiswa S1 di UNESA dan bagaimana cara mengurus cuti kuliah?",
+  "ref": "Tidak ditemukan di pedoman.",
+  "pred": "Berdasarkan konteks yang diberikan, batas maksimal masa studi mahasiswa S1 di UNESA adalah 3 bulan. Untuk mengurus cuti kuliah, Anda perlu mengikuti petunjuk yang disebutkan dalam halaman 54. Dalam hal ini, Anda harus menghitung nilai rerata ujian tugas akhir dan kemudian mengikuti aturan yang berlaku di UNESA."
+ }
+]
