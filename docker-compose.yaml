@@ -1,0 +1,31 @@
+services:
+  cache-service:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+  model-service:
+    build: ./model-service
+    image: tanyata-model:v1.0
+    ports:
+      - "11435:11434"
+  backend-service:
+    build: ./backend-service
+    image: tanyata-backend:v1.0
+    environment:
+      REDIS_HOST: cache-service
+      MODEL_URL: http://model-service:11434
+      MODEL_NAME: qwen2.5:0.5b
+    ports:
+      - "8000:8000"
+    depends_on: [cache-service, model-service]
+  telegram-bot-service:
+    build: ./telegram-bot-service
+    image: tanyata-bot:v1.0
+    env_file: .env
+    environment:
+      BACKEND_URL: http://backend-service:8000
+    depends_on: [backend-service]
+
+volumes:
+  redis-data:
