@@ -7,6 +7,8 @@ services:
   model-service:
     build: ./model-service
     image: tanyata-model:v1.0
+    environment:
+      OLLAMA_KEEP_ALIVE: 24h
     ports:
       - "11435:11434"
   backend-service:
@@ -16,6 +18,7 @@ services:
       REDIS_HOST: cache-service
       MODEL_URL: http://model-service:11434
       MODEL_NAME: qwen2.5:0.5b
+      NUM_PREDICT: "120"
     ports:
       - "8000:8000"
     depends_on: [cache-service, model-service]
