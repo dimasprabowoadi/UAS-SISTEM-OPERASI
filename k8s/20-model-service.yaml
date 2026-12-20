@@ -13,6 +13,7 @@ spec:
       labels:
         app: model-service
     spec:
+      enableServiceLinks: false
       containers:
         - name: model-service
           image: tanyata-model:v1.0
@@ -22,6 +23,9 @@ spec:
           envFrom:
             - configMapRef:
                 name: tanyata-config
+          env:
+            - name: OLLAMA_HOST
+              value: "0.0.0.0:11434"
           resources:
             requests:
               cpu: "500m"
