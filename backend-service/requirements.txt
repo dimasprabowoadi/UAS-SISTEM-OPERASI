@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+httpx
+redis
+prometheus-client
+scikit-learn
